@@ -9,3 +9,5 @@ Welcome to the MonsterMei wiki!
 2.[设计一个有getMin功能的栈](https://github.com/XJohn1031/MonsterMei/wiki/%E8%AE%BE%E8%AE%A1%E4%B8%80%E4%B8%AA%E6%9C%89getMin%E5%8A%9F%E8%83%BD%E7%9A%84%E6%A0%88)
 
 3.[Anaconda和tensorflow](https://github.com/XJohn1031/MonsterMei/wiki/Anaconda%E4%B8%8Etensorflow%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA)
+
+4.[在pycharm中使用tensorflow，附上一个tensorflow小例子](https://github.com/XJohn1031/MonsterMei/wiki/%E5%9C%A8pycharm%E4%B8%AD%E4%BD%BF%E7%94%A8tensorflow%EF%BC%8C%E9%99%84%E4%B8%8A%E4%B8%80%E4%B8%AAtensorflow%E5%B0%8F%E4%BE%8B%E5%AD%90)
