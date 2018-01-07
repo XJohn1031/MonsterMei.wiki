@@ -1,4 +1,4 @@
-Welcome to the MonsterMei wiki!
+
 # 好好写代码
 **Something to show**
 
