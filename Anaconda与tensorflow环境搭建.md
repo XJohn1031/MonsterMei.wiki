@@ -22,3 +22,33 @@ failed to create menu[此处贴上知乎大牛的解决方案](https://www.googl
 !!!!!!!!!!!!!!!!!!!!!!!!!!
 # GG
 还是得重来一遍(手动微笑)
+
+
+# OK,所有问题都解决了，成功装上了Anaconda和Tensorflow(事实证明，还是用最新版的好)
+## Anaconda的解决方案:
+官方的5.0.1版本不行就换一个5.0.1版本，此处是在bt上下载的英文版，之前是中文版
+注意Anaconda在下载之后需要更新一下一些包:conda update --all，看看教程里面的用镜像下载速度会快
+创建tensorflow环境的时候一定要注明python=3.5，命令为: conda create -n tensorflow python=3.5 
+然后使用activate tensorflow激活tensorflow环境
+
+## 使用Anaconda安装Tensorflow：
+网上有很多教程，但是还是遇到了很多问题，贴几个[教程](http://blog.csdn.net/u010858605/article/details/64128466)，
+# 划重点！！！Tensorflow需要python3.5.X版本，如果不是的话，在import tensorflow的时候会报错
+### 推荐：最好还是去[官方](https://www.tensorflow.org/install/install_windows?hl=zh-cn)看教程，虽然对windows确实不太友好，但还是能用的。教程里面那些可能不是最新的目前最新的是1.4.0，很多教程里面都是1.0.1
+CPU版本的命令：pip install --ignore-installed --upgrade tensorflow 
+
+**安装好之后进行测试，这里要注意可能会出现一些错误让你以为没安装成功(手动微笑)**
+不要使用系统的cmd命令测试！！！
+### 这里有两种测试方法：
+1. 使用Anaconda prompt 进入tensorflow的环境(activate tensorflow)，然后用python命令进入python
+2. 使用Anaconda Navigator(用管理员方式打开) 打开Environments选择tensorflow，点击绿色小箭头open with python
+
+然后
+>     import tensorflow as tf
+>     hello = tf.constant('Hello, TensorFlow!')
+>     sess = tf.Session()
+>     print(sess.run(hello))
+第三步sess = tf.Session()的时候输出了一个Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX AVX2，我还以为又失败了，发现是一个CPU支持不编译使用二进制文件(没懂)
+
+最后输出 'Hello, TensorFlow!'
+OK了，坑很多，这些东西对windows都不太友好，Tensorflow安装失败的时候多试几次，别怕麻烦了。
