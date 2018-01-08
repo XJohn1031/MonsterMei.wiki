@@ -26,7 +26,8 @@ failed to create menu[此处贴上知乎大牛的解决方案](https://www.googl
 
 # OK,所有问题都解决了，成功装上了Anaconda和Tensorflow(事实证明，还是用最新版的好)
 ## Anaconda的解决方案:
-官方的5.0.1版本不行就换一个5.0.1版本，此处是在bt上下载的英文版，之前是中文版
+官方的5.0.1版本不行就换一个5.0.1版本，此处是在bt上下载的英文版，之前是中文版。
+### 这里的解决方法我也不确定，可以试一下，是把以前java的环境变量classpath和path删除了，发现装完之后确实path的路径加上的是python的，之后path中的参数被修改成python的了，如果教程中解决不了，可以尝试一下这个方案
 注意Anaconda在下载之后需要更新一下一些包:conda update --all，看看教程里面的用镜像下载速度会快
 创建tensorflow环境的时候一定要注明python=3.5，命令为: conda create -n tensorflow python=3.5 
 然后使用activate tensorflow激活tensorflow环境
