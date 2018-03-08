@@ -12,7 +12,7 @@ eg:mnist_inference中池化层：
 
 返回一个Tensor，类型不变，shape仍然是[batch, height, width, channels]这种形式。
 
-### 在mnist_inference中，池化层过滤器的边长为2，使用全0填充并且步长为2。在得到上一层28*28*32输入的矩阵之后，输出的张量为14*14*32的矩阵。
+### 在mnist_inference中，池化层过滤器的边长为2，使用全0填充并且步长为2。在得到上一层28/*28/*32输入的矩阵之后，输出的张量为14*14*32的矩阵。
 
 参数详解：转载原作者http://blog.csdn.net/mao_xiao_feng/article/details/53453926
 
