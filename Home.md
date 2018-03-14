@@ -17,3 +17,5 @@
 6.[卷积层之tensorflow中的tf.nn.max_pool函数](https://github.com/XJohn1031/MonsterMei/wiki/%E5%8D%B7%E7%A7%AF%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E4%B9%8Btensorflow%E4%B8%AD%E7%9A%84tf.nn.max_pool)
 
 7.[tensorflow中的L2正则化](https://github.com/XJohn1031/MonsterMei/wiki/tensorflow%E4%B8%AD%E7%9A%84L2%E6%AD%A3%E5%88%99%E5%8C%96)
+
+8.[红黑树](https://github.com/XJohn1031/MonsterMei/wiki/%E7%BA%A2%E9%BB%91%E6%A0%91)
