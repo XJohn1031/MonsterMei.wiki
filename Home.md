@@ -19,3 +19,5 @@
 7.[tensorflow中的L2正则化](https://github.com/XJohn1031/MonsterMei/wiki/tensorflow%E4%B8%AD%E7%9A%84L2%E6%AD%A3%E5%88%99%E5%8C%96)
 
 8.[红黑树](https://github.com/XJohn1031/MonsterMei/wiki/%E7%BA%A2%E9%BB%91%E6%A0%91)
+
+9.[判断一个序列是否可能是另外一个压栈序列的弹出序列](https://github.com/XJohn1031/MonsterMei/wiki/%E5%88%A4%E6%96%AD%E4%B8%80%E4%B8%AA%E5%BA%8F%E5%88%97%E6%98%AF%E5%90%A6%E5%8F%AF%E8%83%BD%E6%98%AF%E5%8F%A6%E5%A4%96%E4%B8%80%E4%B8%AA%E5%8E%8B%E6%A0%88%E5%BA%8F%E5%88%97%E7%9A%84%E5%BC%B9%E5%87%BA%E5%BA%8F%E5%88%97)
